@@ -1,6 +1,6 @@
 # Sachin Kalsi
 
-**Data Scientist with expertise in LLMs, NLP, Search, Embedding, and AI systems.**
+**Principal Data Scientist with expertise in building & scaling LLMs, NLP, Search, Embedding, Agents and AI systems.**
 
 Building and optimizing large language model pipelines — training data, constrained inference, NLP at scale.  
 Currently at [Draup](https://draup.com/), powering sales and talent intelligence with ML.
